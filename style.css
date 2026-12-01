@@ -32,3 +32,16 @@ form{display:grid;gap:14px;max-width:600px}
 label{font-family:Helvetica,Arial,sans-serif;font-size:.9rem;font-weight:bold}
 input,select,textarea{width:100%;padding:10px;border:1px solid #c9bfae;border-radius:4px;font-size:1rem;font-family:inherit;background:#fff}
 footer{text-align:center;padding:30px 5vw;border-top:1px solid var(--line);color:var(--muted);font-family:Helvetica,Arial,sans-serif;font-size:.85rem;margin-top:60px}
+
+.hero-grid{display:grid;grid-template-columns:minmax(240px,380px) 1fr;gap:40px;align-items:center;padding:30px 0}
+.hero-grid img{width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+.hero-grid h1{font-size:2.4rem;line-height:1.15;margin:0 0 10px}
+.badge{display:inline-block;border:2px solid var(--accent);color:var(--accent);font-family:Helvetica,Arial,sans-serif;font-weight:bold;letter-spacing:2px;padding:4px 12px;margin:0 0 16px;font-size:.85rem}
+.fn{font-size:.85rem;color:var(--muted);font-style:italic}
+.photo{width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+.art.free{aspect-ratio:auto;background:none;border:0;padding:0}
+.art.free img{height:auto;display:block}
+.media{max-width:680px;margin:0 auto}
+audio{width:100%;margin-top:12px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+@media(max-width:720px){.hero-grid,.split{grid-template-columns:1fr}.hero-grid h1{font-size:1.9rem}}
